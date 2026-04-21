@@ -1,0 +1,8 @@
+opencv-python
+easyocr
+numpy
+requests
+torch
+torchvision
+torchaudio
+flask
