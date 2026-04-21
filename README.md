@@ -66,3 +66,8 @@ A real-time intelligent parking system that uses **AI-powered number plate detec
 
 ## 📊 Flow Diagram
 <img width="820" height="3067" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/0d6b091d-117e-4111-b258-458268c02df0" />
+
+
+<img width="1919" height="1025" alt="Screenshot 2026-04-21 202128" src="https://github.com/user-attachments/assets/69e2f247-df99-4c07-9ba1-d5a7a612c0f1" />
+
+<img width="561" height="1280" alt="WhatsApp Image 2026-04-15 at 1 28 39 AM" src="https://github.com/user-attachments/assets/0469b6c4-2a95-4765-9aba-2c2f4ea5d62f" />
